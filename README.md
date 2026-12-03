@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/kashish-puri/Leetcode_Java/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/kashish-puri/Leetcode_Java/tree/master/0875-koko-eating-bananas) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kashish-puri/Leetcode_Java/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/kashish-puri/Leetcode_Java/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1094-car-pooling](https://github.com/kashish-puri/Leetcode_Java/tree/master/1094-car-pooling) |
 | [1250-check-if-it-is-a-good-array](https://github.com/kashish-puri/Leetcode_Java/tree/master/1250-check-if-it-is-a-good-array) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/kashish-puri/Leetcode_Java/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/kashish-puri/Leetcode_Java/tree/master/0085-maximal-rectangle) |
 | [0867-transpose-matrix](https://github.com/kashish-puri/Leetcode_Java/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
 ## Simulation
 |  |
 | ------- |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/kashish-puri/Leetcode_Java/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/kashish-puri/Leetcode_Java/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/kashish-puri/Leetcode_Java/tree/master/0322-coin-change) |
+| [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
