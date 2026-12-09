@@ -1,14 +1,16 @@
 class Solution {
     public int jump(int[] nums) {
-        int maxR = 0;
-        int currR = 0;
+        int far = 0;
+        int l = 0, r = 0;
         int jump = 0;
-        for(int i = 0; i < nums.length - 1; i++){
-            maxR = Math.max(maxR, i + nums[i]);
-            if(i == currR){
-                jump++;
-                currR = maxR;
+        int n = nums.length;
+        while(r < n - 1){
+            for(int i = l; i <= r; i++){
+                far = Math.max(far, i + nums[i]);
             }
+            l = r + 1;
+            r = far;
+            jump += 1;
         }
         return jump;
     }
