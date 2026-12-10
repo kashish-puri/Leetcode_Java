@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/kashish-puri/Leetcode_Java/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kashish-puri/Leetcode_Java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kashish-puri/Leetcode_Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/kashish-puri/Leetcode_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/kashish-puri/Leetcode_Java/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kashish-puri/Leetcode_Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/kashish-puri/Leetcode_Java/tree/master/0152-maximum-product-subarray) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/kashish-puri/Leetcode_Java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kashish-puri/Leetcode_Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0128-longest-consecutive-sequence](https://github.com/kashish-puri/Leetcode_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/kashish-puri/Leetcode_Java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kashish-puri/Leetcode_Java/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kashish-puri/Leetcode_Java/tree/master/0160-intersection-of-two-linked-lists) |
@@ -639,5 +641,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/kashish-puri/Leetcode_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/kashish-puri/Leetcode_Java/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
