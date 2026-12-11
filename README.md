@@ -422,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/kashish-puri/Leetcode_Java/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/kashish-puri/Leetcode_Java/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/kashish-puri/Leetcode_Java/tree/master/0322-coin-change) |
+| [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
@@ -467,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kashish-puri/Leetcode_Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/kashish-puri/Leetcode_Java/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/kashish-puri/Leetcode_Java/tree/master/0543-diameter-of-binary-tree) |
+| [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -647,4 +649,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kashish-puri/Leetcode_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/kashish-puri/Leetcode_Java/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
+## Graph Theory
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
