@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/kashish-puri/Leetcode_Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/kashish-puri/Leetcode_Java/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
 | [1094-car-pooling](https://github.com/kashish-puri/Leetcode_Java/tree/master/1094-car-pooling) |
 | [1250-check-if-it-is-a-good-array](https://github.com/kashish-puri/Leetcode_Java/tree/master/1250-check-if-it-is-a-good-array) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kashish-puri/Leetcode_Java/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kashish-puri/Leetcode_Java/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/kashish-puri/Leetcode_Java/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
 ## Simulation
 |  |
 | ------- |
@@ -428,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kashish-puri/Leetcode_Java/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -475,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/kashish-puri/Leetcode_Java/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/kashish-puri/Leetcode_Java/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
+| [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -657,6 +661,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/kashish-puri/Leetcode_Java/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/kashish-puri/Leetcode_Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
+| [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
