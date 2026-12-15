@@ -428,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/kashish-puri/Leetcode_Java/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/kashish-puri/Leetcode_Java/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/kashish-puri/Leetcode_Java/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/kashish-puri/Leetcode_Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/kashish-puri/Leetcode_Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
@@ -477,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/kashish-puri/Leetcode_Java/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/kashish-puri/Leetcode_Java/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/kashish-puri/Leetcode_Java/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/kashish-puri/Leetcode_Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/kashish-puri/Leetcode_Java/tree/master/1020-number-of-enclaves) |
 ## Binary Search Tree
@@ -561,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/kashish-puri/Leetcode_Java/tree/master/0743-network-delay-time) |
 | [1094-car-pooling](https://github.com/kashish-puri/Leetcode_Java/tree/master/1094-car-pooling) |
 ## Primality Test
 |  |
@@ -666,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/kashish-puri/Leetcode_Java/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/kashish-puri/Leetcode_Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
 ## Graph Coloring
 |  |
@@ -675,4 +679,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/kashish-puri/Leetcode_Java/tree/master/0785-is-graph-bipartite) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/kashish-puri/Leetcode_Java/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/kashish-puri/Leetcode_Java/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
